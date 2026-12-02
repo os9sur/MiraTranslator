@@ -1,168 +1,168 @@
 {
-"guide": {
-    "enabled": true,
-    "minDays": 0,
-    "de": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 Neu: Video-Shadowing",
-        "level": "info",
-        "content": "Die Untertitellisten von YouTube- und X-Videos unterstützen jetzt Shadowing-Übungen. Spiele einzelne Sätze ab, wiederhole sie und sprich direkt mit dem Video mit. Öffne dazu die Untertitelliste und wähle „Shadowing“ aus.",
-        "gotIt": "Verstanden",
-        "scope": "popup"
-      }
-    ],
-    "en": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 New: Video Shadowing",
-        "level": "info",
-        "content": "Shadowing practice is now available in the subtitle lists for YouTube and X videos. Play individual lines, repeat them, and practise speaking along with the video. Open the subtitle list and select “Shadowing” to get started.",
-        "gotIt": "Got it",
-        "scope": "popup"
-      }
-    ],
-    "vi": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 Mới: Tính năng luyện nói theo video",
-        "level": "info",
-        "content": "Danh sách phụ đề của video trên YouTube và X hiện đã có tính năng luyện nói theo từng câu. Bạn có thể phát lại từng câu và luyện nói theo video. Mở danh sách phụ đề rồi chọn “Luyện nói” để bắt đầu.",
-        "gotIt": "Đã hiểu",
-        "scope": "popup"
-      }
-    ],
-    "tr": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 Yeni: Video ile Shadowing",
-        "level": "info",
-        "content": "YouTube ve X videolarının altyazı listelerine artık shadowing çalışması eklendi. Cümleleri tek tek oynatabilir, tekrar dinleyebilir ve videoyla birlikte konuşma pratiği yapabilirsiniz. Başlamak için altyazı listesini açıp “Shadowing” seçeneğine tıklayın.",
-        "gotIt": "Anladım",
-        "scope": "popup"
-      }
-    ],
-    "es": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 Novedad: Shadowing con vídeos",
-        "level": "info",
-        "content": "Las listas de subtítulos de los vídeos de YouTube y X ya incluyen ejercicios de shadowing. Puedes reproducir cada frase, repetirla y practicar hablando al mismo ritmo que el vídeo. Abre la lista de subtítulos y selecciona «Shadowing» para empezar.",
-        "gotIt": "Entendido",
-        "scope": "popup"
-      }
-    ],
-    "fr": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 Nouveau : entraînement au shadowing vidéo",
-        "level": "info",
-        "content": "Les listes de sous-titres des vidéos YouTube et X proposent désormais des exercices de répétition orale. Faites jouer une phrase, répétez-la et entraînez-vous en suivant la vidéo. Ouvrez la liste des sous-titres, puis choisissez « Shadowing » pour commencer.",
-        "gotIt": "Compris",
-        "scope": "popup"
-      }
-    ],
-    "it": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 Novità: Shadowing con i video",
-        "level": "info",
-        "content": "Ora puoi esercitarti con lo shadowing direttamente dalle liste dei sottotitoli dei video YouTube e X. Riproduci una frase alla volta, ripetila e allenati a parlare seguendo il video. Apri la lista dei sottotitoli e seleziona “Shadowing” per iniziare.",
-        "gotIt": "Ho capito",
-        "scope": "popup"
-      }
-    ],
-    "pt-BR": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 Novidade: Shadowing com vídeos",
-        "level": "info",
-        "content": "Agora você pode praticar shadowing diretamente nas listas de legendas dos vídeos do YouTube e do X. Reproduza uma frase por vez, repita e pratique a fala acompanhando o vídeo. Abra a lista de legendas e selecione “Shadowing” para começar.",
-        "gotIt": "Entendi",
-        "scope": "popup"
-      }
-    ],
-    "ru": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 Новое: повторение за видео",
-        "level": "info",
-        "content": "В списках субтитров YouTube и X теперь доступна тренировка повторения за видео. Воспроизводите фразы по одной, повторяйте их и тренируйте речь, следуя за видео. Откройте список субтитров и выберите «Повторение».",
-        "gotIt": "Понятно",
-        "scope": "popup"
-      }
-    ],
-    "ar": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 جديد: التدرّب على الترديد مع الفيديو",
-        "level": "info",
-        "content": "أصبحت تمارين الترديد مع الفيديو متاحة الآن في قوائم الترجمة النصية لمقاطع YouTube وX. شغّل كل جملة على حدة، وكررها، وتدرّب على التحدث بالتزامن مع الفيديو. افتح قائمة الترجمة النصية واختر «الترديد» للبدء.",
-        "gotIt": "حسنًا",
-        "scope": "popup"
-      }
-    ],
-    "fa": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 قابلیت جدید: تمرین سایه‌گویی با ویدئو",
-        "level": "info",
-        "content": "از این پس می‌توانید در فهرست زیرنویس ویدئوهای YouTube و X تمرین سایه‌گویی انجام دهید. جمله‌ها را یکی‌یکی پخش کنید، آن‌ها را تکرار کنید و هم‌زمان با ویدئو صحبت کردن را تمرین کنید. برای شروع، فهرست زیرنویس را باز کنید و گزینه «سایه‌گویی» را انتخاب کنید.",
-        "gotIt": "متوجه شدم",
-        "scope": "popup"
-      }
-    ],
-    "th": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 ใหม่: ฟีเจอร์ฝึกพูดตามวิดีโอ",
-        "level": "info",
-        "content": "ตอนนี้คุณสามารถฝึกพูดตามทีละประโยคได้จากรายการคำบรรยายของวิดีโอ YouTube และ X เล่นแต่ละประโยคซ้ำ แล้วฝึกพูดตามเสียงในวิดีโอได้เลย เปิดรายการคำบรรยายแล้วเลือก “ฝึกพูดตาม” เพื่อเริ่มต้น",
-        "gotIt": "เข้าใจแล้ว",
-        "scope": "popup"
-      }
-    ],
-    "zh-CN": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 新增视频跟读功能",
-        "level": "info",
-        "content": "YouTube 和 X 视频的字幕列表现已支持跟读练习。你可以逐句播放、重复练习，跟着视频训练听力和口语。打开字幕列表，点击「跟读」即可开始。",
-        "gotIt": "知道了",
-        "scope": "popup"
-      }
-    ],
-    "zh-TW": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 新增影片跟讀功能",
-        "level": "info",
-        "content": "YouTube 和 X 影片的字幕清單現在支援跟讀練習。你可以逐句播放、重複練習，跟著影片訓練聽力與口說。開啟字幕清單，點選「跟讀」即可開始。",
-        "gotIt": "知道了",
-        "scope": "popup"
-      }
-    ],
-    "ja": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 新機能：動画のシャドーイング",
-        "level": "info",
-        "content": "YouTube と X の動画字幕リストで、シャドーイング練習ができるようになりました。文ごとに再生して繰り返し、動画に合わせて声に出して練習できます。字幕リストを開き、「シャドーイング」を選択して始めましょう。",
-        "gotIt": "わかりました",
-        "scope": "popup"
-      }
-    ],
-    "ko": [
-      {
-        "id": "notice_20261128_video_shadowing",
-        "title": "🎧 새 기능: 동영상 쉐도잉",
-        "level": "info",
-        "content": "이제 YouTube와 X 동영상의 자막 목록에서 쉐도잉 연습을 할 수 있습니다. 문장을 하나씩 재생하고 반복하면서 영상에 맞춰 따라 말해 보세요. 자막 목록을 열고 '쉐도잉'을 선택하면 시작할 수 있습니다.",
-        "gotIt": "확인",
-        "scope": "popup"
-      }
-    ]
-  },
+    "guide": {
+        "enabled": true,
+        "minDays": 0,
+        "de": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 Neu: Video-Shadowing",
+                "level": "info",
+                "content": "Die Untertitellisten von YouTube- und X-Videos unterstützen jetzt Shadowing-Übungen. Spiele einzelne Sätze ab, wiederhole sie und sprich direkt mit dem Video mit. Öffne dazu die Untertitelliste und wähle „Shadowing“ aus.",
+                "gotIt": "Verstanden",
+                "scope": "popup"
+            }
+        ],
+        "en": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 New: Video Shadowing",
+                "level": "info",
+                "content": "Shadowing practice is now available in the subtitle lists for YouTube and X videos. Play individual lines, repeat them, and practise speaking along with the video. Open the subtitle list and select “Shadowing” to get started.",
+                "gotIt": "Got it",
+                "scope": "popup"
+            }
+        ],
+        "vi": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 Mới: Tính năng luyện nói theo video",
+                "level": "info",
+                "content": "Danh sách phụ đề của video trên YouTube và X hiện đã có tính năng luyện nói theo từng câu. Bạn có thể phát lại từng câu và luyện nói theo video. Mở danh sách phụ đề rồi chọn “Luyện nói” để bắt đầu.",
+                "gotIt": "Đã hiểu",
+                "scope": "popup"
+            }
+        ],
+        "tr": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 Yeni: Video ile Shadowing",
+                "level": "info",
+                "content": "YouTube ve X videolarının altyazı listelerine artık shadowing çalışması eklendi. Cümleleri tek tek oynatabilir, tekrar dinleyebilir ve videoyla birlikte konuşma pratiği yapabilirsiniz. Başlamak için altyazı listesini açıp “Shadowing” seçeneğine tıklayın.",
+                "gotIt": "Anladım",
+                "scope": "popup"
+            }
+        ],
+        "es": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 Novedad: Shadowing con vídeos",
+                "level": "info",
+                "content": "Las listas de subtítulos de los vídeos de YouTube y X ya incluyen ejercicios de shadowing. Puedes reproducir cada frase, repetirla y practicar hablando al mismo ritmo que el vídeo. Abre la lista de subtítulos y selecciona «Shadowing» para empezar.",
+                "gotIt": "Entendido",
+                "scope": "popup"
+            }
+        ],
+        "fr": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 Nouveau : entraînement au shadowing vidéo",
+                "level": "info",
+                "content": "Les listes de sous-titres des vidéos YouTube et X proposent désormais des exercices de répétition orale. Faites jouer une phrase, répétez-la et entraînez-vous en suivant la vidéo. Ouvrez la liste des sous-titres, puis choisissez « Shadowing » pour commencer.",
+                "gotIt": "Compris",
+                "scope": "popup"
+            }
+        ],
+        "it": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 Novità: Shadowing con i video",
+                "level": "info",
+                "content": "Ora puoi esercitarti con lo shadowing direttamente dalle liste dei sottotitoli dei video YouTube e X. Riproduci una frase alla volta, ripetila e allenati a parlare seguendo il video. Apri la lista dei sottotitoli e seleziona “Shadowing” per iniziare.",
+                "gotIt": "Ho capito",
+                "scope": "popup"
+            }
+        ],
+        "pt-BR": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 Novidade: Shadowing com vídeos",
+                "level": "info",
+                "content": "Agora você pode praticar shadowing diretamente nas listas de legendas dos vídeos do YouTube e do X. Reproduza uma frase por vez, repita e pratique a fala acompanhando o vídeo. Abra a lista de legendas e selecione “Shadowing” para começar.",
+                "gotIt": "Entendi",
+                "scope": "popup"
+            }
+        ],
+        "ru": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 Новое: повторение за видео",
+                "level": "info",
+                "content": "В списках субтитров YouTube и X теперь доступна тренировка повторения за видео. Воспроизводите фразы по одной, повторяйте их и тренируйте речь, следуя за видео. Откройте список субтитров и выберите «Повторение».",
+                "gotIt": "Понятно",
+                "scope": "popup"
+            }
+        ],
+        "ar": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 جديد: التدرّب على الترديد مع الفيديو",
+                "level": "info",
+                "content": "أصبحت تمارين الترديد مع الفيديو متاحة الآن في قوائم الترجمة النصية لمقاطع YouTube وX. شغّل كل جملة على حدة، وكررها، وتدرّب على التحدث بالتزامن مع الفيديو. افتح قائمة الترجمة النصية واختر «الترديد» للبدء.",
+                "gotIt": "حسنًا",
+                "scope": "popup"
+            }
+        ],
+        "fa": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 قابلیت جدید: تمرین سایه‌گویی با ویدئو",
+                "level": "info",
+                "content": "از این پس می‌توانید در فهرست زیرنویس ویدئوهای YouTube و X تمرین سایه‌گویی انجام دهید. جمله‌ها را یکی‌یکی پخش کنید، آن‌ها را تکرار کنید و هم‌زمان با ویدئو صحبت کردن را تمرین کنید. برای شروع، فهرست زیرنویس را باز کنید و گزینه «سایه‌گویی» را انتخاب کنید.",
+                "gotIt": "متوجه شدم",
+                "scope": "popup"
+            }
+        ],
+        "th": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 ใหม่: ฟีเจอร์ฝึกพูดตามวิดีโอ",
+                "level": "info",
+                "content": "ตอนนี้คุณสามารถฝึกพูดตามทีละประโยคได้จากรายการคำบรรยายของวิดีโอ YouTube และ X เล่นแต่ละประโยคซ้ำ แล้วฝึกพูดตามเสียงในวิดีโอได้เลย เปิดรายการคำบรรยายแล้วเลือก “ฝึกพูดตาม” เพื่อเริ่มต้น",
+                "gotIt": "เข้าใจแล้ว",
+                "scope": "popup"
+            }
+        ],
+        "zh-CN": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 新增视频跟读功能",
+                "level": "info",
+                "content": "YouTube 和 X 视频的字幕列表现已支持跟读练习。你可以逐句播放、重复练习，跟着视频训练听力和口语。打开字幕列表，点击「跟读」即可开始。",
+                "gotIt": "知道了",
+                "scope": "popup"
+            }
+        ],
+        "zh-TW": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 新增影片跟讀功能",
+                "level": "info",
+                "content": "YouTube 和 X 影片的字幕清單現在支援跟讀練習。你可以逐句播放、重複練習，跟著影片訓練聽力與口說。開啟字幕清單，點選「跟讀」即可開始。",
+                "gotIt": "知道了",
+                "scope": "popup"
+            }
+        ],
+        "ja": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 新機能：動画のシャドーイング",
+                "level": "info",
+                "content": "YouTube と X の動画字幕リストで、シャドーイング練習ができるようになりました。文ごとに再生して繰り返し、動画に合わせて声に出して練習できます。字幕リストを開き、「シャドーイング」を選択して始めましょう。",
+                "gotIt": "わかりました",
+                "scope": "popup"
+            }
+        ],
+        "ko": [
+            {
+                "id": "notice_20261128_video_shadowing",
+                "title": "🎧 새 기능: 동영상 쉐도잉",
+                "level": "info",
+                "content": "이제 YouTube와 X 동영상의 자막 목록에서 쉐도잉 연습을 할 수 있습니다. 문장을 하나씩 재생하고 반복하면서 영상에 맞춰 따라 말해 보세요. 자막 목록을 열고 '쉐도잉'을 선택하면 시작할 수 있습니다.",
+                "gotIt": "확인",
+                "scope": "popup"
+            }
+        ]
+    },
     "notices": {
         "enabled": true,
         "minDays": 0,
@@ -189,38 +189,38 @@
                     "aiComparison": "两种方式最终都是通过 AI 服务商提供的模型进行翻译。主要区别在于 API Key 的管理方式、费用结算方式以及翻译内容的数据传输路径。自备 API Key 可以让用户直接管理自己的消费和额度，自主选择或更换模型，同时减少额外的中间传输环节。",
                     "providersIntro": "支持的服务与模型包括：",
                     "providers": [
-                        "OpenRouter：一个 Key 即可使用几乎所有主流模型；",
+                        "OpenRouter：提供免费模型，也支持付费模型；",
                         {
                             "parts": [
                                 {
-                                    "text": "Groq：有"
+                                    "text": "Groq：提供"
                                 },
                                 {
                                     "text": "免费额度",
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "，响应快；"
+                                    "text": "；"
                                 }
                             ]
                         },
                         {
                             "parts": [
                                 {
-                                    "text": "Gemini：有"
+                                    "text": "Gemini：提供"
                                 },
                                 {
                                     "text": "免费额度",
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "，但限制较严格；"
+                                    "text": "；"
                                 }
                             ]
                         },
                         "GPT、Claude、DeepL、SiliconFlow、Ollama，以及任何兼容 OpenAI 接口的服务。"
                     ],
-                    "providerLimits": "具体规则和额度请以各服务商官方说明为准。",
+                    "providerLimits": "各服务商的免费额度、可用模型及使用规则由服务商自行决定，并可能随时调整。具体情况请以各服务商官方说明为准。",
                     "speed": "为尽量降低触发翻译服务请求频率限制的概率，网页内容会分块排队翻译，而不是同时发送大量请求，因此较长的网页可能需要一些时间。实际速度也取决于所选翻译引擎和网络状况。",
                     "simplified": "本插件不提供简繁转换，目前也没有加入该功能的计划。简体中文与繁体中文在不同地区的用词习惯有很大差异，单纯转换字形并不合适。考虑到大多数人都看得懂简繁文字，目前不打算为此增加软件复杂度。",
                     "footer": "Mira Translator 最初是为了满足个人使用需求而开发的，后来决定免费分享给大家。本插件无需注册账号或登录即可使用。不收取任何使用费用，也不接受打赏或捐赠。开发与维护需要投入大量时间和精力，因此，本项目不提供免费定制开发。未来的功能更新将根据整体规划和维护情况安排。",
@@ -271,7 +271,7 @@
                     "aiComparison": "兩種方式最終都是透過 AI 服務供應商提供的模型進行翻譯。主要差異在於 API Key 的管理方式、費用計算方式，以及翻譯內容的傳輸路徑。自備 API Key 可以讓使用者直接掌握自己的花費與使用額度，自行選擇或更換模型，同時減少額外的中介傳輸環節。",
                     "providersIntro": "支援的服務與模型包括：",
                     "providers": [
-                        "OpenRouter：一組 Key 即可使用幾乎所有主流模型；",
+                        "OpenRouter：提供免費模型，也支援付費模型；",
                         {
                             "parts": [
                                 {
@@ -282,7 +282,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "，回應速度快；"
+                                    "text": "；"
                                 }
                             ]
                         },
@@ -296,13 +296,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "，但使用限制較多；"
+                                    "text": "；"
                                 }
                             ]
                         },
                         "GPT、Claude、DeepL、SiliconFlow、Ollama，以及任何相容 OpenAI API 的服務。"
                     ],
-                    "providerLimits": "具體使用規則與額度，請以各服務供應商的官方說明為準。",
+                    "providerLimits": "各服務供應商的免費額度、可用模型與使用規則均由供應商自行決定，且可能隨時調整。具體情況請以各供應商官方說明為準。",
                     "speed": "為了盡可能降低觸發翻譯服務請求頻率限制的機率，網頁內容會分批排隊翻譯，而不是同時送出大量請求，因此較長的網頁可能需要一些時間。實際翻譯速度也取決於所選用的翻譯引擎與網路狀況。",
                     "simplified": "本擴充功能不提供簡繁轉換，目前也沒有加入這項功能的計畫。簡體中文與繁體中文在不同地區的用語習慣有很大差異，單純轉換字形並不合適。考量到大多數人都看得懂簡體與繁體中文，目前不打算為此增加軟體的複雜度。",
                     "footer": "Mira Translator 最初是為了滿足個人使用需求而開發的，後來決定免費分享給大家。本擴充功能無須註冊帳號或登入即可使用。不收取任何使用費用，也不接受打賞或捐贈。開發與維護需要投入大量時間與精力，因此，本專案不提供免費客製化開發。未來的功能更新將依照整體規劃與實際維護情況安排。",
@@ -352,7 +352,7 @@
                     "aiComparison": "Both approaches ultimately use models provided by AI service providers. The main differences are who manages the API Key, how usage is billed, and how translation content is transmitted. With your own API Key, you can manage your spending and usage limits directly, freely choose or switch between models, and avoid an additional intermediary in the data transfer process.",
                     "providersIntro": "Supported services and models include:",
                     "providers": [
-                        "OpenRouter: One Key provides access to almost all major models;",
+                        "OpenRouter: Offers free and paid models;",
                         {
                             "parts": [
                                 {
@@ -363,7 +363,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " and fast responses;"
+                                    "text": ";"
                                 }
                             ]
                         },
@@ -377,13 +377,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": ", but with relatively strict usage limits;"
+                                    "text": ";"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama, and any service compatible with the OpenAI API."
                     ],
-                    "providerLimits": "Please refer to each provider's official documentation for the latest rules and usage limits.",
+                    "providerLimits": "Free usage, available models, and usage policies are determined by each provider and may change at any time. Please refer to each provider's official documentation for details.",
                     "speed": "To reduce the likelihood of hitting translation service rate limits, webpage content is translated in queued batches rather than sending a large number of requests simultaneously. As a result, longer webpages may take some time to translate. Actual performance also depends on the selected translation engine and network conditions.",
                     "footer": "Mira Translator was originally developed to meet my own needs, and I later decided to share it with everyone for free. The extension can be used without creating an account or signing in. There is no charge for using the extension, and we do not accept tips or donations. Development and maintenance require a significant investment of time and effort; therefore, free custom development is not offered. Future feature updates will be determined by the overall roadmap and maintenance needs.",
                     "summaryTitle": "At a glance",
@@ -431,7 +431,7 @@
                     "aiComparison": "どちらの方法でも、最終的にはAIサービス提供元が提供するモデルを利用して翻訳します。主な違いは、API Keyの管理者、料金の決済方法、そして翻訳内容のデータ転送経路です。自分でAPI Keyを取得すれば、利用料金や使用上限を直接管理でき、モデルの選択や変更も自由に行えます。また、データ転送における余分な中継経路を減らすことができます。",
                     "providersIntro": "対応しているサービスとモデル：",
                     "providers": [
-                        "OpenRouter：1つのKeyで、ほぼすべての主要モデルを利用できます。",
+                        "OpenRouter：無料モデルと有料モデルを利用できます。",
                         {
                             "parts": [
                                 {
@@ -442,7 +442,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "があり、応答も高速です。"
+                                    "text": "を提供しています。"
                                 }
                             ]
                         },
@@ -456,13 +456,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "がありますが、利用制限は比較的厳しめです。"
+                                    "text": "を提供しています。"
                                 }
                             ]
                         },
                         "GPT、Claude、DeepL、SiliconFlow、Ollama、およびOpenAI API互換のサービス。"
                     ],
-                    "providerLimits": "具体的な利用条件や上限については、各サービス提供元の公式情報をご確認ください。",
+                    "providerLimits": "無料利用枠、利用可能なモデル、利用条件は各サービス提供元が定めており、予告なく変更される場合があります。詳しくは各サービス提供元の公式情報をご確認ください。",
                     "speed": "翻訳サービスのリクエスト制限に達する可能性をできるだけ抑えるため、ウェブページのコンテンツは大量のリクエストを同時に送信するのではなく、分割して順番に翻訳します。そのため、長いページでは翻訳に時間がかかる場合があります。実際の速度は、選択した翻訳エンジンやネットワーク環境にも左右されます。",
                     "footer": "Mira Translator は、もともと自分自身の利用ニーズを満たすために開発し、その後、皆さんに無料で共有することにしました。この拡張機能はアカウント登録やログインなしで利用できます。利用料金は一切かからず、投げ銭や寄付も受け付けていません。開発とメンテナンスには多くの時間と労力が必要なため、個別のカスタマイズ開発を無料で行うことはありません。今後の機能更新は、全体的な開発方針とメンテナンスの状況に応じて行います。",
                     "summaryTitle": "最初にご確認ください",
@@ -510,7 +510,7 @@
                     "aiComparison": "두 방식 모두 최종적으로 AI 서비스 제공업체가 제공하는 모델을 사용합니다. 주요 차이는 API Key의 관리 주체, 비용 정산 방식, 번역 내용의 데이터 전송 경로에 있습니다. 직접 API Key를 발급받으면 지출과 사용 한도를 직접 관리할 수 있고, 원하는 모델을 자유롭게 선택하거나 변경할 수도 있습니다. 또한 데이터 전송 과정에서 추가적인 중간 경유 단계를 줄일 수 있습니다.",
                     "providersIntro": "지원하는 서비스 및 모델은 다음과 같습니다.",
                     "providers": [
-                        "OpenRouter: 하나의 Key로 거의 모든 주요 모델 이용 가능;",
+                        "OpenRouter: 무료 모델과 유료 모델을 모두 제공합니다;",
                         {
                             "parts": [
                                 {
@@ -521,7 +521,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "을 제공하며 응답 속도가 빠릅니다;"
+                                    "text": "을 제공합니다;"
                                 }
                             ]
                         },
@@ -535,13 +535,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "을 제공하지만 이용 제한이 비교적 엄격합니다;"
+                                    "text": "을 제공합니다;"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama 및 OpenAI API와 호환되는 모든 서비스."
                     ],
-                    "providerLimits": "구체적인 이용 규칙과 한도는 각 서비스 제공업체의 공식 안내를 확인해 주세요.",
+                    "providerLimits": "무료 사용량, 이용 가능한 모델 및 사용 정책은 각 서비스 제공업체가 결정하며 언제든지 변경될 수 있습니다. 자세한 내용은 각 제공업체의 공식 안내를 확인해 주세요.",
                     "speed": "번역 서비스의 요청 빈도 제한에 걸릴 가능성을 최대한 줄이기 위해 웹페이지 콘텐츠를 한꺼번에 대량 요청하는 대신 여러 부분으로 나누어 순차적으로 번역합니다. 따라서 내용이 긴 웹페이지는 번역에 시간이 걸릴 수 있습니다. 실제 속도는 선택한 번역 엔진과 네트워크 환경에도 영향을 받습니다.",
                     "footer": "Mira Translator는 원래 개인적인 사용 요구를 충족하기 위해 개발했으며, 이후 모든 분과 무료로 공유하기로 했습니다. 이 확장 프로그램은 계정 등록이나 로그인 없이 사용할 수 있습니다. 이용 요금은 없으며, 후원이나 기부도 받지 않습니다. 개발과 유지 관리에는 상당한 시간과 노력이 필요하므로 무료 맞춤 개발은 제공하지 않습니다. 향후 기능 업데이트는 전체 개발 계획과 유지 관리 상황에 따라 결정됩니다.",
                     "summaryTitle": "먼저 확인해 주세요",
@@ -589,38 +589,38 @@
                     "aiComparison": "En ambos casos, las traducciones se realizan utilizando modelos proporcionados por servicios de IA. Las principales diferencias están en quién administra la API Key, cómo se facturan los costes y cuál es la ruta que siguen los datos durante la traducción. Al utilizar tu propia API Key, puedes controlar directamente tus gastos y límites de uso, elegir o cambiar de modelo libremente y reducir los intermediarios en la transmisión de datos.",
                     "providersIntro": "Entre los servicios y modelos compatibles se incluyen:",
                     "providers": [
-                        "OpenRouter: Una sola Key permite acceder a casi todos los modelos principales;",
+                        "OpenRouter: ofrece modelos gratuitos y de pago;",
                         {
                             "parts": [
                                 {
-                                    "text": "Groq: Ofrece un "
+                                    "text": "Groq: ofrece un "
                                 },
                                 {
                                     "text": "nivel gratuito",
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " y respuestas rápidas;"
+                                    "text": ";"
                                 }
                             ]
                         },
                         {
                             "parts": [
                                 {
-                                    "text": "Gemini: Ofrece un "
+                                    "text": "Gemini: ofrece un "
                                 },
                                 {
                                     "text": "nivel gratuito",
                                     "tone": "free"
                                 },
                                 {
-                                    "text": ", pero sus límites de uso son relativamente estrictos;"
+                                    "text": ";"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama y cualquier servicio compatible con la API de OpenAI."
                     ],
-                    "providerLimits": "Consulta la documentación oficial de cada proveedor para conocer las condiciones y los límites de uso específicos.",
+                    "providerLimits": "El uso gratuito, los modelos disponibles y las condiciones de uso dependen de cada proveedor y pueden cambiar en cualquier momento. Consulta la documentación oficial de cada proveedor para obtener más información.",
                     "speed": "Para reducir al máximo la posibilidad de alcanzar los límites de frecuencia de las solicitudes del servicio de traducción, el contenido de las páginas web se traduce por bloques y en cola, en lugar de enviar muchas solicitudes al mismo tiempo. Por eso, las páginas más largas pueden tardar un poco en traducirse. La velocidad real también depende del motor de traducción elegido y de las condiciones de la red.",
                     "footer": "Mira Translator se desarrolló originalmente para satisfacer mis propias necesidades y, más adelante, decidí compartirlo con todos de forma gratuita. La extensión se puede utilizar sin crear una cuenta ni iniciar sesión. No tiene ningún coste de uso y tampoco aceptamos propinas ni donaciones. El desarrollo y el mantenimiento requieren una inversión considerable de tiempo y esfuerzo; por eso, no ofrecemos desarrollo personalizado gratuito. Las futuras actualizaciones dependerán del plan general del proyecto y de las necesidades de mantenimiento.",
                     "summaryTitle": "Información esencial",
@@ -668,7 +668,7 @@
                     "aiComparison": "Nos dois casos, a tradução é feita com modelos fornecidos por serviços de IA. As principais diferenças estão em quem gerencia a API Key, como os custos são cobrados e por onde o conteúdo passa durante a tradução. Ao usar sua própria API Key, você pode controlar diretamente seus gastos e limites de uso, escolher ou trocar de modelo livremente e reduzir as etapas intermediárias na transmissão dos dados.",
                     "providersIntro": "Entre os serviços e modelos compatíveis estão:",
                     "providers": [
-                        "OpenRouter: uma única Key permite acessar praticamente todos os principais modelos;",
+                        "OpenRouter: oferece modelos gratuitos e pagos;",
                         {
                             "parts": [
                                 {
@@ -679,7 +679,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " e respostas rápidas;"
+                                    "text": ";"
                                 }
                             ]
                         },
@@ -693,13 +693,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": ", mas com limites de uso relativamente rigorosos;"
+                                    "text": ";"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama e qualquer serviço compatível com a API da OpenAI."
                     ],
-                    "providerLimits": "Consulte as informações oficiais de cada provedor para conhecer as regras e os limites de uso específicos.",
+                    "providerLimits": "O uso gratuito, os modelos disponíveis e as regras de utilização são definidos por cada provedor e podem mudar a qualquer momento. Consulte as informações oficiais de cada provedor para obter detalhes.",
                     "speed": "Para reduzir ao máximo a possibilidade de atingir os limites de frequência do serviço de tradução, o conteúdo das páginas é traduzido em blocos, em uma fila, em vez de enviar muitas solicitações ao mesmo tempo. Por isso, páginas mais longas podem levar algum tempo para serem traduzidas. A velocidade real também depende do mecanismo de tradução escolhido e das condições da rede.",
                     "footer": "O Mira Translator foi desenvolvido originalmente para atender às minhas próprias necessidades de uso e, posteriormente, decidi compartilhá-lo gratuitamente com todos. A extensão pode ser usada sem criar uma conta ou fazer login. Não há nenhuma cobrança pelo uso, e também não aceitamos gorjetas nem doações. O desenvolvimento e a manutenção exigem um investimento considerável de tempo e esforço. Por isso, não oferecemos desenvolvimento personalizado gratuito. As futuras atualizações de recursos dependerão do planejamento geral do projeto e das necessidades de manutenção.",
                     "summaryTitle": "Informações importantes",
@@ -747,18 +747,18 @@
                     "aiComparison": "В обоих случаях перевод выполняется с помощью моделей, предоставляемых поставщиками ИИ. Основные различия заключаются в том, кто управляет API Key, как оплачивается использование и по какому маршруту передаётся содержимое для перевода. При использовании собственного API Key вы можете самостоятельно контролировать расходы и лимиты, свободно выбирать и менять модели, а также сократить количество промежуточных этапов при передаче данных.",
                     "providersIntro": "Поддерживаемые сервисы и модели:",
                     "providers": [
-                        "OpenRouter: один Key открывает доступ практически ко всем основным моделям;",
+                        "OpenRouter: предлагает бесплатные и платные модели;",
                         {
                             "parts": [
                                 {
                                     "text": "Groq: предоставляет "
                                 },
                                 {
-                                    "text": "бесплатный лимит",
+                                    "text": "бесплатный тариф",
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " и отличается высокой скоростью ответа;"
+                                    "text": ";"
                                 }
                             ]
                         },
@@ -768,17 +768,17 @@
                                     "text": "Gemini: предоставляет "
                                 },
                                 {
-                                    "text": "бесплатный лимит",
+                                    "text": "бесплатный тариф",
                                     "tone": "free"
                                 },
                                 {
-                                    "text": ", но ограничения на использование сравнительно строгие;"
+                                    "text": ";"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama и любые сервисы, совместимые с OpenAI API."
                     ],
-                    "providerLimits": "Актуальные правила и лимиты использования уточняйте в официальной документации соответствующих поставщиков.",
+                    "providerLimits": "Условия бесплатного использования, доступные модели и правила использования определяются каждым поставщиком и могут измениться в любое время. Подробности смотрите в официальной документации соответствующего поставщика.",
                     "speed": "Чтобы снизить вероятность достижения лимитов запросов переводческого сервиса, содержимое веб-страниц переводится частями, последовательно, а не посредством одновременной отправки большого количества запросов. Поэтому перевод длинных страниц может занимать некоторое время. Фактическая скорость также зависит от выбранного движка перевода и качества сетевого соединения.",
                     "footer": "Mira Translator изначально разрабатывался для удовлетворения моих личных потребностей, а затем я решил бесплатно поделиться им со всеми. Расширением можно пользоваться без регистрации учётной записи и входа в систему. Плата за использование не взимается; мы также не принимаем чаевые и пожертвования. Разработка и поддержка требуют значительных затрат времени и усилий, поэтому бесплатная индивидуальная разработка не предоставляется. Дальнейшие обновления функций будут зависеть от общего плана развития проекта и потребностей в техническом обслуживании.",
                     "summaryTitle": "Кратко о главном",
@@ -826,7 +826,7 @@
                     "aiComparison": "في كلتا الحالتين، تتم الترجمة باستخدام النماذج التي يوفرها مزودو خدمات الذكاء الاصطناعي. ويكمن الاختلاف الأساسي في الجهة التي تدير مفتاح API، وطريقة احتساب التكاليف، ومسار نقل محتوى الترجمة. عند استخدام API Key الخاص بك، يمكنك إدارة نفقاتك وحدود الاستخدام بنفسك، واختيار النماذج أو تغييرها بحرية، بالإضافة إلى تقليل خطوات نقل البيانات عبر الوسطاء.",
                     "providersIntro": "تشمل الخدمات والنماذج المدعومة:",
                     "providers": [
-                        "OpenRouter: يتيح مفتاح واحد الوصول إلى جميع النماذج الرئيسية تقريبًا؛",
+                        "OpenRouter: يوفر نماذج مجانية ومدفوعة؛",
                         {
                             "parts": [
                                 {
@@ -837,7 +837,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " مع سرعة استجابة عالية؛"
+                                    "text": "؛"
                                 }
                             ]
                         },
@@ -851,13 +851,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "، لكن قيود الاستخدام أكثر صرامة نسبيًا؛"
+                                    "text": "؛"
                                 }
                             ]
                         },
                         "GPT وClaude وDeepL وSiliconFlow وOllama، بالإضافة إلى أي خدمة متوافقة مع OpenAI API."
                     ],
-                    "providerLimits": "يرجى الرجوع إلى الوثائق الرسمية لكل مزود خدمة للاطلاع على القواعد وحدود الاستخدام المحددة.",
+                    "providerLimits": "يحدد كل مزود بنفسه الاستخدام المجاني والنماذج المتاحة وقواعد الاستخدام، وقد تتغير هذه الشروط في أي وقت. يرجى الرجوع إلى المعلومات الرسمية لكل مزود لمعرفة التفاصيل.",
                     "speed": "للحد قدر الإمكان من احتمالية تجاوز حدود الطلبات التي تفرضها خدمات الترجمة، تتم ترجمة محتوى صفحات الويب على دفعات متتابعة بدلًا من إرسال عدد كبير من الطلبات في الوقت نفسه. لذلك قد تستغرق ترجمة الصفحات الطويلة بعض الوقت. وتعتمد السرعة الفعلية أيضًا على محرك الترجمة المختار وظروف الشبكة.",
                     "footer": "تم تطوير Mira Translator في الأصل لتلبية احتياجاتي الشخصية، ثم قررت مشاركته مع الجميع مجانًا. يمكن استخدام الإضافة دون إنشاء حساب أو تسجيل الدخول. لا توجد أي رسوم للاستخدام، كما أننا لا نقبل الإكراميات أو التبرعات. يتطلب التطوير والصيانة استثمارًا كبيرًا من الوقت والجهد، لذلك لا نقدم تطويرًا مخصصًا مجانًا. وستعتمد تحديثات الميزات مستقبلًا على خطة التطوير العامة واحتياجات الصيانة.",
                     "summaryTitle": "أهم المعلومات باختصار",
@@ -905,7 +905,7 @@
                     "aiComparison": "Her iki yöntemde de çeviri, yapay zekâ hizmet sağlayıcılarının sunduğu modeller kullanılarak yapılır. Temel farklar; API Key'i kimin yönettiği, maliyetlerin nasıl tahsil edildiği ve çeviri içeriğinin hangi veri aktarım yolunu izlediğidir. Kendi API Key'inizi kullandığınızda harcamalarınızı ve kullanım limitlerinizi doğrudan yönetebilir, modelleri özgürce seçebilir veya değiştirebilirsiniz. Ayrıca verilerin aktarımı sırasında aradaki ek aktarım adımlarını azaltabilirsiniz.",
                     "providersIntro": "Desteklenen hizmetler ve modeller:",
                     "providers": [
-                        "OpenRouter: Tek bir Key ile neredeyse tüm önemli modellere erişebilirsiniz;",
+                        "OpenRouter: Ücretsiz ve ücretli modeller sunar;",
                         {
                             "parts": [
                                 {
@@ -916,7 +916,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " sunar ve hızlı yanıt verir;"
+                                    "text": " sunar;"
                                 }
                             ]
                         },
@@ -930,13 +930,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " sunar ancak kullanım kısıtlamaları nispeten katıdır;"
+                                    "text": " sunar;"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama ve OpenAI API ile uyumlu tüm hizmetler."
                     ],
-                    "providerLimits": "Güncel kullanım koşulları ve limitler için lütfen ilgili hizmet sağlayıcıların resmî belgelerini inceleyin.",
+                    "providerLimits": "Ücretsiz kullanım, sunulan modeller ve kullanım koşulları her hizmet sağlayıcı tarafından belirlenir ve herhangi bir zamanda değişebilir. Ayrıntılar için ilgili sağlayıcının resmî bilgilerini inceleyin.",
                     "speed": "Çeviri hizmetlerinin istek sınırlarına takılma olasılığını azaltmak için web sayfası içeriği aynı anda çok sayıda istek gönderilerek değil, parçalara ayrılıp sırayla çevrilir. Bu nedenle uzun web sayfalarının çevrilmesi biraz zaman alabilir. Gerçek çeviri hızı, seçilen çeviri motoruna ve ağ koşullarına da bağlıdır.",
                     "footer": "Mira Translator ilk olarak kendi kullanım ihtiyaçlarımı karşılamak için geliştirildi; daha sonra herkesle ücretsiz olarak paylaşmaya karar verdim. Eklenti, hesap oluşturmadan veya giriş yapmadan kullanılabilir. Kullanım için herhangi bir ücret alınmaz; bahşiş veya bağış da kabul etmiyoruz. Geliştirme ve bakım önemli ölçüde zaman ve emek gerektiriyor. Bu nedenle ücretsiz özel geliştirme hizmeti sunmuyoruz. Gelecekteki özellik güncellemeleri genel geliştirme planına ve bakım ihtiyaçlarına göre belirlenecektir.",
                     "summaryTitle": "Önemli bilgiler",
@@ -984,7 +984,7 @@
                     "aiComparison": "Bei beiden Varianten werden letztlich Modelle der jeweiligen KI-Anbieter für die Übersetzung verwendet. Die wesentlichen Unterschiede liegen darin, wer den API Key verwaltet, wie die Kosten abgerechnet werden und über welchen Weg die zu übersetzenden Inhalte übertragen werden. Mit einem eigenen API Key kannst du deine Ausgaben und Nutzungslimits direkt kontrollieren, Modelle frei auswählen oder wechseln und zusätzliche Zwischenstationen bei der Datenübertragung vermeiden.",
                     "providersIntro": "Unterstützte Dienste und Modelle sind unter anderem:",
                     "providers": [
-                        "OpenRouter: Mit einem einzigen Key erhältst du Zugriff auf nahezu alle gängigen Modelle;",
+                        "OpenRouter: Bietet kostenlose und kostenpflichtige Modelle;",
                         {
                             "parts": [
                                 {
@@ -995,7 +995,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " und schnelle Antworten;"
+                                    "text": ";"
                                 }
                             ]
                         },
@@ -1009,13 +1009,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": ", allerdings mit vergleichsweise strengen Nutzungslimits;"
+                                    "text": ";"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama sowie alle Dienste, die mit der OpenAI API kompatibel sind."
                     ],
-                    "providerLimits": "Die genauen Nutzungsbedingungen und Kontingente findest du in den offiziellen Informationen der jeweiligen Anbieter.",
+                    "providerLimits": "Kostenlose Nutzung, verfügbare Modelle und Nutzungsbedingungen werden von den jeweiligen Anbietern festgelegt und können jederzeit geändert werden. Einzelheiten findest du in den offiziellen Informationen des jeweiligen Anbieters.",
                     "speed": "Um das Risiko zu verringern, die Anfragelimits der Übersetzungsdienste zu erreichen, werden Webseiteninhalte in mehreren aufeinanderfolgenden Abschnitten übersetzt, anstatt eine große Anzahl von Anfragen gleichzeitig zu senden. Deshalb kann die Übersetzung längerer Webseiten etwas Zeit in Anspruch nehmen. Die tatsächliche Geschwindigkeit hängt außerdem vom gewählten Übersetzungsdienst und der Netzwerkverbindung ab.",
                     "footer": "Mira Translator wurde ursprünglich entwickelt, um meinen eigenen Anforderungen gerecht zu werden. Später habe ich mich entschieden, die Erweiterung kostenlos mit allen zu teilen. Die Erweiterung kann ohne Konto und ohne Anmeldung genutzt werden. Für die Nutzung fallen keine Gebühren an; Trinkgelder oder Spenden nehmen wir ebenfalls nicht an. Entwicklung und Wartung erfordern einen erheblichen Zeit- und Arbeitsaufwand. Daher bieten wir keine kostenlose individuelle Entwicklung an. Künftige Funktionsupdates richten sich nach der allgemeinen Projektplanung und dem Wartungsbedarf.",
                     "summaryTitle": "Das Wichtigste auf einen Blick",
@@ -1063,7 +1063,7 @@
                     "aiComparison": "Dans les deux cas, les traductions reposent sur les modèles fournis par les services d'IA. Les principales différences concernent la gestion de l'API Key, la facturation et le chemin emprunté par les données pendant la traduction. En utilisant votre propre API Key, vous gardez le contrôle direct sur vos dépenses et vos limites d'utilisation, vous pouvez choisir ou changer librement de modèle et vous évitez une étape intermédiaire supplémentaire dans le transfert des données.",
                     "providersIntro": "Les services et modèles compatibles comprennent notamment :",
                     "providers": [
-                        "OpenRouter : une seule Key permet d'accéder à presque tous les principaux modèles ;",
+                        "OpenRouter : propose des modèles gratuits et payants ;",
                         {
                             "parts": [
                                 {
@@ -1074,7 +1074,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " et des réponses rapides ;"
+                                    "text": " ;"
                                 }
                             ]
                         },
@@ -1088,13 +1088,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": ", mais avec des limites d'utilisation relativement strictes ;"
+                                    "text": " ;"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama, ainsi que tout service compatible avec l'API OpenAI."
                     ],
-                    "providerLimits": "Pour connaître les conditions et les quotas exacts, veuillez consulter les informations officielles de chaque fournisseur.",
+                    "providerLimits": "L'accès gratuit, les modèles disponibles et les conditions d'utilisation sont déterminés par chaque fournisseur et peuvent changer à tout moment. Veuillez consulter les informations officielles de chaque fournisseur pour plus de détails.",
                     "speed": "Afin de réduire autant que possible le risque d'atteindre les limites de requêtes des services de traduction, le contenu des pages web est traduit par blocs successifs, plutôt que d'envoyer un grand nombre de requêtes simultanément. Les pages plus longues peuvent donc prendre un certain temps à traduire. La vitesse réelle dépend également du moteur de traduction choisi et de la qualité de votre connexion réseau.",
                     "footer": "Mira Translator a été développé à l’origine pour répondre à mes propres besoins, puis j’ai décidé de le partager gratuitement avec tout le monde. L’extension peut être utilisée sans créer de compte ni se connecter. Son utilisation est entièrement gratuite, et nous n’acceptons ni pourboires ni dons. Le développement et la maintenance demandent beaucoup de temps et d’efforts ; c’est pourquoi nous ne proposons pas de développement personnalisé gratuit. Les futures mises à jour dépendront de la feuille de route générale du projet et des besoins de maintenance.",
                     "summaryTitle": "L’essentiel à retenir",
@@ -1142,7 +1142,7 @@
                     "aiComparison": "In entrambi i casi, la traduzione viene effettuata utilizzando i modelli forniti dai servizi AI. Le principali differenze riguardano chi gestisce la API Key, come vengono addebitati i costi e il percorso seguito dai contenuti durante la trasmissione. Utilizzando una propria API Key, puoi controllare direttamente le spese e i limiti di utilizzo, scegliere o cambiare liberamente modello ed evitare un ulteriore passaggio intermedio nella trasmissione dei dati.",
                     "providersIntro": "Tra i servizi e i modelli supportati figurano:",
                     "providers": [
-                        "OpenRouter: una sola Key consente di accedere a quasi tutti i principali modelli;",
+                        "OpenRouter: offre modelli gratuiti e a pagamento;",
                         {
                             "parts": [
                                 {
@@ -1153,7 +1153,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " e risposte rapide;"
+                                    "text": ";"
                                 }
                             ]
                         },
@@ -1167,13 +1167,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": ", ma con limiti di utilizzo relativamente restrittivi;"
+                                    "text": ";"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama e qualsiasi servizio compatibile con l'API OpenAI."
                     ],
-                    "providerLimits": "Per conoscere le condizioni e i limiti di utilizzo aggiornati, consulta la documentazione ufficiale dei rispettivi fornitori.",
+                    "providerLimits": "L'utilizzo gratuito, i modelli disponibili e le condizioni d'uso sono stabiliti da ciascun provider e possono cambiare in qualsiasi momento. Per i dettagli, consulta le informazioni ufficiali del provider.",
                     "speed": "Per ridurre il più possibile il rischio di raggiungere i limiti di richieste dei servizi di traduzione, i contenuti delle pagine web vengono tradotti in blocchi successivi, anziché inviare un gran numero di richieste contemporaneamente. Di conseguenza, le pagine più lunghe possono richiedere un po' di tempo per essere tradotte. La velocità effettiva dipende anche dal motore di traduzione scelto e dalle condizioni della rete.",
                     "footer": "Mira Translator è stato sviluppato inizialmente per soddisfare le mie esigenze personali e in seguito ho deciso di condividerlo gratuitamente con tutti. L’estensione può essere utilizzata senza creare un account né effettuare l’accesso. L’utilizzo non prevede alcun costo e non accettiamo mance o donazioni. Lo sviluppo e la manutenzione richiedono un notevole investimento di tempo e impegno; pertanto non offriamo sviluppo personalizzato gratuito. I futuri aggiornamenti dipenderanno dal piano generale del progetto e dalle esigenze di manutenzione.",
                     "summaryTitle": "Le informazioni principali",
@@ -1221,7 +1221,7 @@
                     "aiComparison": "Cả hai cách đều sử dụng các mô hình do nhà cung cấp dịch vụ AI cung cấp. Điểm khác biệt chính nằm ở việc ai quản lý API Key, cách tính phí và đường truyền dữ liệu trong quá trình dịch. Khi sử dụng API Key riêng, bạn có thể trực tiếp kiểm soát chi tiêu và hạn mức sử dụng, tự do lựa chọn hoặc thay đổi mô hình, đồng thời giảm bớt các khâu trung gian trong quá trình truyền dữ liệu.",
                     "providersIntro": "Các dịch vụ và mô hình được hỗ trợ bao gồm:",
                     "providers": [
-                        "OpenRouter: Một Key có thể truy cập gần như tất cả các mô hình phổ biến;",
+                        "OpenRouter: cung cấp cả mô hình miễn phí và trả phí;",
                         {
                             "parts": [
                                 {
@@ -1232,7 +1232,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " và tốc độ phản hồi nhanh;"
+                                    "text": ";"
                                 }
                             ]
                         },
@@ -1246,13 +1246,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " nhưng giới hạn sử dụng tương đối nghiêm ngặt;"
+                                    "text": ";"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama và mọi dịch vụ tương thích với OpenAI API."
                     ],
-                    "providerLimits": "Vui lòng tham khảo thông tin chính thức của từng nhà cung cấp để biết các quy định và hạn mức sử dụng cụ thể.",
+                    "providerLimits": "Mức sử dụng miễn phí, các mô hình khả dụng và quy định sử dụng do từng nhà cung cấp quyết định và có thể thay đổi bất cứ lúc nào. Vui lòng xem thông tin chính thức của từng nhà cung cấp để biết chi tiết.",
                     "speed": "Để hạn chế tối đa khả năng chạm đến giới hạn yêu cầu của dịch vụ dịch thuật, nội dung trang web được chia thành từng phần và xử lý lần lượt, thay vì gửi một lượng lớn yêu cầu cùng lúc. Vì vậy, những trang web dài có thể cần thêm thời gian để dịch. Tốc độ thực tế cũng phụ thuộc vào công cụ dịch được chọn và tình trạng mạng.",
                     "footer": "Mira Translator ban đầu được phát triển để đáp ứng nhu cầu sử dụng cá nhân của tôi, sau đó tôi quyết định chia sẻ miễn phí với mọi người. Bạn có thể sử dụng tiện ích mà không cần tạo tài khoản hoặc đăng nhập. Việc sử dụng hoàn toàn miễn phí và chúng tôi cũng không nhận tiền tip hay quyên góp. Việc phát triển và bảo trì đòi hỏi nhiều thời gian và công sức, vì vậy chúng tôi không cung cấp dịch vụ phát triển tùy chỉnh miễn phí. Các bản cập nhật tính năng trong tương lai sẽ tùy thuộc vào kế hoạch phát triển chung và nhu cầu bảo trì của dự án.",
                     "summaryTitle": "Những điều cần biết",
@@ -1300,7 +1300,7 @@
                     "aiComparison": "ทั้งสองวิธีใช้โมเดลที่ให้บริการโดยผู้ให้บริการ AI เหมือนกัน ความแตกต่างหลักอยู่ที่ว่าใครเป็นผู้จัดการ API Key วิธีเรียกเก็บค่าใช้จ่าย และเส้นทางการส่งข้อมูลระหว่างการแปล หากใช้ API Key ของตนเอง คุณจะสามารถควบคุมค่าใช้จ่ายและโควตาการใช้งานได้โดยตรง เลือกหรือเปลี่ยนโมเดลได้อย่างอิสระ และลดขั้นตอนการส่งข้อมูลผ่านตัวกลางเพิ่มเติม",
                     "providersIntro": "บริการและโมเดลที่รองรับ ได้แก่:",
                     "providers": [
-                        "OpenRouter: ใช้ Key เพียงหนึ่งรายการก็สามารถเข้าถึงโมเดลหลัก ๆ ได้เกือบทั้งหมด;",
+                        "OpenRouter: มีทั้งโมเดลฟรีและโมเดลแบบชำระเงิน;",
                         {
                             "parts": [
                                 {
@@ -1311,7 +1311,7 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "และตอบสนองได้รวดเร็ว;"
+                                    "text": ";"
                                 }
                             ]
                         },
@@ -1325,13 +1325,13 @@
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " แต่มีข้อจำกัดในการใช้งานค่อนข้างเข้มงวด;"
+                                    "text": ";"
                                 }
                             ]
                         },
                         "GPT, Claude, DeepL, SiliconFlow, Ollama และบริการอื่น ๆ ที่รองรับ OpenAI API"
                     ],
-                    "providerLimits": "โปรดตรวจสอบเงื่อนไขและโควตาการใช้งานจากข้อมูลอย่างเป็นทางการของผู้ให้บริการแต่ละราย",
+                    "providerLimits": "ปริมาณการใช้งานฟรี โมเดลที่พร้อมให้ใช้ และเงื่อนไขการใช้งานกำหนดโดยผู้ให้บริการแต่ละรายและอาจเปลี่ยนแปลงได้ทุกเมื่อ โปรดดูข้อมูลอย่างเป็นทางการของผู้ให้บริการแต่ละรายเพื่อทราบรายละเอียด",
                     "speed": "เพื่อลดโอกาสในการใช้งานเกินขีดจำกัดจำนวนคำขอของบริการแปลภาษา เนื้อหาบนหน้าเว็บจะถูกแบ่งเป็นส่วน ๆ และจัดคิวแปลตามลำดับ แทนการส่งคำขอจำนวนมากพร้อมกัน ดังนั้น หน้าเว็บที่มีเนื้อหายาวอาจต้องใช้เวลาในการแปลมากขึ้น ความเร็วจริงยังขึ้นอยู่กับระบบแปลภาษาที่เลือกและสภาพเครือข่ายด้วย",
                     "footer": "Mira Translator เริ่มต้นจากการพัฒนาขึ้นเพื่อตอบโจทย์ความต้องการใช้งานส่วนตัวของฉัน ก่อนที่ฉันจะตัดสินใจแบ่งปันให้ทุกคนใช้งานฟรี ส่วนขยายนี้ใช้งานได้โดยไม่ต้องสมัครบัญชีหรือเข้าสู่ระบบ ไม่มีค่าใช้จ่ายในการใช้งาน และเราไม่รับเงินทิปหรือเงินบริจาค การพัฒนาและบำรุงรักษาต้องใช้เวลาและความพยายามอย่างมาก ดังนั้น เราจึงไม่มีบริการพัฒนาหรือปรับแต่งตามคำขอโดยไม่คิดค่าใช้จ่าย การอัปเดตฟีเจอร์ในอนาคตจะขึ้นอยู่กับแผนการพัฒนาโดยรวมและความจำเป็นในการบำรุงรักษาโครงการ",
                     "summaryTitle": "ข้อมูลสำคัญที่ควรทราบ",
@@ -1379,38 +1379,38 @@
                     "aiComparison": "در هر دو روش، ترجمه در نهایت با استفاده از مدل‌هایی انجام می‌شود که ارائه‌دهندگان سرویس‌های هوش مصنوعی عرضه می‌کنند. تفاوت‌های اصلی در این است که چه کسی API Key را مدیریت می‌کند، هزینه‌ها چگونه محاسبه می‌شوند و محتوای ترجمه از چه مسیری منتقل می‌شود. با استفاده از API Key شخصی، می‌توانید هزینه‌ها و محدودیت‌های مصرف خود را مستقیماً مدیریت کنید، آزادانه مدل‌ها را انتخاب یا عوض کنید و مراحل واسطه‌ای اضافی در انتقال داده‌ها را کاهش دهید.",
                     "providersIntro": "سرویس‌ها و مدل‌های پشتیبانی‌شده عبارت‌اند از:",
                     "providers": [
-                        "OpenRouter: با یک Key می‌توانید تقریباً به تمام مدل‌های اصلی دسترسی داشته باشید؛",
+                        "OpenRouter: مدل‌های رایگان و پولی ارائه می‌دهد؛",
                         {
                             "parts": [
                                 {
-                                    "text": "Groq: دارای "
+                                    "text": "Groq: "
                                 },
                                 {
                                     "text": "سهمیه رایگان",
                                     "tone": "free"
                                 },
                                 {
-                                    "text": " و سرعت پاسخ‌گویی بالا؛"
+                                    "text": " ارائه می‌دهد؛"
                                 }
                             ]
                         },
                         {
                             "parts": [
                                 {
-                                    "text": "Gemini: دارای "
+                                    "text": "Gemini: "
                                 },
                                 {
                                     "text": "سهمیه رایگان",
                                     "tone": "free"
                                 },
                                 {
-                                    "text": "، اما با محدودیت‌های نسبتاً سخت‌گیرانه؛"
+                                    "text": " ارائه می‌دهد؛"
                                 }
                             ]
                         },
                         "GPT، Claude، DeepL، SiliconFlow، Ollama و هر سرویسی که با OpenAI API سازگار باشد."
                     ],
-                    "providerLimits": "برای اطلاع از قوانین و سهمیه‌های دقیق، لطفاً مستندات رسمی هر ارائه‌دهنده را بررسی کنید.",
+                    "providerLimits": "میزان استفاده رایگان، مدل‌های در دسترس و قوانین استفاده را هر ارائه‌دهنده تعیین می‌کند و ممکن است در هر زمان تغییر کند. برای جزئیات، اطلاعات رسمی هر ارائه‌دهنده را بررسی کنید.",
                     "speed": "برای کاهش احتمال رسیدن به محدودیت تعداد درخواست‌های سرویس ترجمه، محتوای صفحات وب به بخش‌های کوچک‌تر تقسیم شده و به‌ترتیب در صف ترجمه قرار می‌گیرد، به‌جای اینکه تعداد زیادی درخواست به‌طور هم‌زمان ارسال شود. به همین دلیل، ترجمه صفحات طولانی ممکن است کمی زمان ببرد. سرعت واقعی همچنین به موتور ترجمه انتخاب‌شده و وضعیت شبکه بستگی دارد.",
                     "footer": "Mira Translator در ابتدا برای پاسخ‌گویی به نیازهای شخصی من توسعه داده شد و سپس تصمیم گرفتم آن را به‌صورت رایگان با همه به اشتراک بگذارم. این افزونه بدون نیاز به ایجاد حساب کاربری یا ورود به سیستم قابل استفاده است. استفاده از آن هیچ هزینه‌ای ندارد و همچنین انعام یا کمک مالی نمی‌پذیریم. توسعه و نگهداری به زمان و تلاش قابل‌توجهی نیاز دارد؛ بنابراین خدمات توسعه یا شخصی‌سازی اختصاصی به‌صورت رایگان ارائه نمی‌شود. به‌روزرسانی قابلیت‌ها در آینده بر اساس برنامه کلی توسعه و نیازهای نگهداری پروژه انجام خواهد شد.",
                     "summaryTitle": "نکات مهم در یک نگاه",
