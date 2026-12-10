@@ -52,7 +52,6 @@
 Mira Translator is no longer maintained for Firefox. No further updates or technical support will be provided, and continued functionality of the Firefox version is not guaranteed.
 
 **[Read why Firefox support was discontinued →](https://os9sur.github.io/mira-trans/72-hours-of-copy-paste.html)**
-
 <br>
 
 <p align="center">
