@@ -20,6 +20,18 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://chromewebstore.google.com/detail/mira-translator-immersive/hmmllfdmkbmmfffjekhmmbhhfhhnocmn"><img src="https://img.shields.io/badge/Chrome-4285F4?logo=googlechrome&logoColor=white" alt="Chrome"></a>
+  <a href="https://microsoftedge.microsoft.com/addons/detail/ofhlbeoigddhlpompkgbmbdhpbffmife"><img src="https://custom-icon-badges.demolab.com/badge/Microsoft_Edge-2771D8?logo=edge-white&logoColor=white" alt="Microsoft Edge"></a>
+</p>
+
+**⚠️ Firefox Support Discontinued**
+
+Mira Translator is no longer maintained for Firefox. No further updates or technical support will be provided, and continued functionality of the Firefox version is not guaranteed.
+
+**[Read why Firefox support was discontinued →](https://os9sur.github.io/mira-trans/72-hours-of-copy-paste.html)**
+<br>
+
 > ## ⚠️ 版权声明 / Copyright Notice
 >
 > **本仓库是 Mira Translator 唯一官方源码仓库。**
@@ -42,17 +54,6 @@
 >
 > ---
 
-<p align="center">
-  <a href="https://chromewebstore.google.com/detail/mira-translator-immersive/hmmllfdmkbmmfffjekhmmbhhfhhnocmn"><img src="https://img.shields.io/badge/Chrome-4285F4?logo=googlechrome&logoColor=white" alt="Chrome"></a>
-  <a href="https://microsoftedge.microsoft.com/addons/detail/ofhlbeoigddhlpompkgbmbdhpbffmife"><img src="https://custom-icon-badges.demolab.com/badge/Microsoft_Edge-2771D8?logo=edge-white&logoColor=white" alt="Microsoft Edge"></a>
-</p>
-
-**⚠️ Firefox Support Discontinued**
-
-Mira Translator is no longer maintained for Firefox. No further updates or technical support will be provided, and continued functionality of the Firefox version is not guaranteed.
-
-**[Read why Firefox support was discontinued →](https://os9sur.github.io/mira-trans/72-hours-of-copy-paste.html)**
-<br>
 
 <p align="center">
   <img src="images/bird_screenshot.png" width="415" alt="Translation Preview">
