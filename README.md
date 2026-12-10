@@ -44,8 +44,20 @@
 
 <p align="center">
   <a href="https://chromewebstore.google.com/detail/mira-translator-immersive/hmmllfdmkbmmfffjekhmmbhhfhhnocmn"><img src="https://img.shields.io/badge/Chrome-4285F4?logo=googlechrome&logoColor=white" alt="Chrome"></a>
-  <a href="https://addons.mozilla.org/firefox/addon/mira-translator/"><img src="https://img.shields.io/badge/Firefox-FF7139?logo=firefoxbrowser&logoColor=white" alt="Firefox"></a>
   <a href="https://microsoftedge.microsoft.com/addons/detail/ofhlbeoigddhlpompkgbmbdhpbffmife"><img src="https://custom-icon-badges.demolab.com/badge/Microsoft_Edge-2771D8?logo=edge-white&logoColor=white" alt="Microsoft Edge"></a>
+</p>
+
+> **⚠️ Firefox Support Discontinued**
+>
+> Mira Translator is no longer maintained for Firefox. No further updates or technical support will be provided, and continued functionality of the Firefox version is not guaranteed.
+>
+> **[Read why Firefox support was discontinued →](https://os9sur.github.io/mira-trans/72-hours-of-copy-paste.html)**
+
+<br>
+
+<p align="center">
+  <img src="images/bird_screenshot.png" width="415" alt="Translation Preview">
+  <img src="images/settings_screenshot.png" width="415" alt="Settings">
 </p>
 
 <br>
@@ -85,33 +97,53 @@ This tool was created to fill the need for a functional, transparent, source-ava
 
 ### Features
 
-* **Performance:** The extension is built using native JavaScript with a core size of approximately 300KB+, aimed at minimizing browser resource usage.
+- **Lightweight & Efficient:** Built with vanilla JavaScript, with a core size of approximately 300KB+, designed to minimize resource usage while providing a full-featured translation experience.
 
-* **Visual Configuration:** A panel is provided to adjust translation styles, colors, and layout, which are applied directly to the webpage.
+- **Immersive Webpage Translation:** Translate web pages into bilingual layouts while preserving the original page structure as much as possible. Choose which parts of a page to translate, and use the visual element selector to include or exclude specific areas.
 
-* **YouTube Integration:** Includes dual-language subtitle rendering, player adjustments, subtitle downloading, and AI-powered subtitle segmentation for more natural sentence breaks while preserving subtitle timing.
+- **PDF & EPUB Translation:** Translate text-based PDF documents and EPUB e-books. Original mathematical formulas and symbols in PDFs are preserved. Scanned or image-only PDFs are not supported.
 
-* **AI Subtitle Segmentation:** AI can automatically segment YouTube subtitles into more natural sentences based on context, improving readability while keeping the original subtitle timing aligned with speech.
+- **YouTube & X (Twitter) Video Subtitles:** Translate video subtitles on YouTube and X, with bilingual subtitle display. YouTube also supports subtitle preview and download, as well as word lookup and vocabulary saving directly from subtitles.
 
-* **Input Field Translation:** Supports quick translation directly in text input fields. Press the configured shortcut or trigger method to translate text without leaving the current input field.
+- **AI Subtitle Generation:** Use AI speech recognition to generate and translate subtitles for YouTube and X videos that do not have captions. AI-powered subtitle segmentation can also organize YouTube subtitles into more natural sentence breaks while preserving their original timing.
 
-* **Flexible Engine Assignment:** Different translation engines can be assigned to different translation scenarios. For example, one engine can be used for webpage translation, another for YouTube subtitles, and another for input field or selection translation, allowing users to choose the most suitable engine for each task.
+- **Subtitle Shadowing:** Practice speaking along with video subtitles to improve listening comprehension, pronunciation, and speaking fluency.
 
-* **Privacy:** API keys are stored locally in the browser. The extension does not use intermediary servers for translation processing.
+- **Multi-Engine & Custom API Support:** Compatible with OpenAI and OpenAI-compatible APIs, Claude, Gemini, DeepL, SiliconFlow, local models such as Ollama, and other supported services. Custom API endpoints are also supported.
 
-* **Multi-Engine Support:** Compatible with ChatGPT/OpenAI (and any OpenAI-compatible APIs), Claude, Gemini, DeepL, SiliconFlow, local models such as Ollama, and more. Users can also configure custom API endpoints.
+- **Context-Aware AI Translation:** Uses surrounding text to understand context and produce more natural translations instead of translating isolated words or sentences.
 
-* **AI Context-Aware Translation:** Uses surrounding context to produce more accurate and natural translations, rather than translating isolated words or sentences.
+- **Custom AI Translation Styles:** Configure different translation styles for individual websites, such as conversational wording for entertainment content or a more formal style for academic and professional material.
 
-* **Element Selection:** Rather than translating the entire page by default, Mira focuses on main content areas out of the box — menus and other UI chrome are skipped to avoid layout breakage and visual clutter. Users can select additional areas to translate, or exclude specific ones, as needed.
+- **AI Sentence Analysis:** Analyze sentence structure, grammar, and expressions to better understand the original text.
 
-* **Data Synchronization:** Supports syncing configurations and saved vocabulary via Google Drive or WebDAV.
+- **AI-Generated Practice Tests:** Generate personalized exercises and tests based on words saved in your vocabulary notebook.
 
-* **Vocabulary Learning:** Enables users to save words or phrases directly from translated text into a local list, allowing for future review, editing, and cross-device synchronization.
+- **AI Image Recognition & Translation:** Send images from web pages to your selected AI service for text recognition and translation.
 
-* **Mobile Support:** Compatible with mobile browsers such as Microsoft Edge and Firefox on Android, allowing for seamless translation on the go.
+- **Vocabulary Notebook:** Save words and sentences from translated text, video subtitles, and other supported contexts for later review and organization.
 
-* **Keyboard Shortcuts:** Supports configurable keyboard shortcuts for common translation actions, such as translating the paragraph or word under the mouse cursor. Users can customize shortcuts to fit their workflow.
+- **Vocabulary Highlighting:** Automatically highlight saved vocabulary on web pages and in supported video subtitles, making it easier to recognize and review familiar words.
+
+- **Daily Review Cards & Vocabulary Practice:** Review saved words with daily cards and practice exercises to reinforce memory and track learning progress.
+
+- **Custom Glossary:** Define specialized terms and preferred translations to maintain consistent terminology across websites and technical or professional content. Glossary terms can also be highlighted automatically.
+
+- **Flexible Translation Engine Assignment:** Assign different translation engines to individual tasks, including webpage translation, text selection, video subtitles, instant translation, and quick input.
+
+- **Website-Specific Settings:** Configure translation behavior globally or individually for each website. Toggle automatic translation for the current site directly from the extension popup, with the choice remembered automatically.
+
+- **Quick Translation Tools:** Translate selected text, words under the mouse cursor, and text entered in input fields. A quick translation window is also available for convenient access without leaving the current page.
+
+- **Keyboard Shortcuts:** Customize shortcuts for common translation actions to fit your workflow.
+
+- **Smart Caching:** Cache translation results to reduce repeated requests and improve responsiveness.
+
+- **Cross-Device Synchronization:** Sync settings and saved vocabulary across devices through Google Drive, OneDrive, or WebDAV.
+
+- **Privacy:** API keys are stored locally in the browser. Mira does not operate an intermediary translation server; requests are sent directly from the browser to the translation provider you configure.
+
+**AI Service Requirements:** Mira does not provide free AI translation, built-in AI services, or usage credits. AI translation, sentence analysis, test generation, video speech recognition, and image recognition require an API key from a third-party provider. Pricing and usage limits depend on the provider you choose.
 
 ---
 
