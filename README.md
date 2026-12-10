@@ -47,11 +47,11 @@
   <a href="https://microsoftedge.microsoft.com/addons/detail/ofhlbeoigddhlpompkgbmbdhpbffmife"><img src="https://custom-icon-badges.demolab.com/badge/Microsoft_Edge-2771D8?logo=edge-white&logoColor=white" alt="Microsoft Edge"></a>
 </p>
 
-> **⚠️ Firefox Support Discontinued**
->
-> Mira Translator is no longer maintained for Firefox. No further updates or technical support will be provided, and continued functionality of the Firefox version is not guaranteed.
->
-> **[Read why Firefox support was discontinued →](https://os9sur.github.io/mira-trans/72-hours-of-copy-paste.html)**
+**⚠️ Firefox Support Discontinued**
+
+Mira Translator is no longer maintained for Firefox. No further updates or technical support will be provided, and continued functionality of the Firefox version is not guaranteed.
+
+**[Read why Firefox support was discontinued →](https://os9sur.github.io/mira-trans/72-hours-of-copy-paste.html)**
 
 <br>
 
