@@ -60,13 +60,6 @@ Mira Translator is no longer maintained for Firefox. No further updates or techn
   <img src="images/settings_screenshot.png" width="415" alt="Settings">
 </p>
 
-<br>
-
-<p align="center">
-  <img src="images/bird_screenshot.png" width="415" alt="Translation Preview">
-  <img src="images/settings_screenshot.png" width="415" alt="Settings">
-</p>
-
 ---
 
 ## 💡 Project Scope & Free Alternatives
